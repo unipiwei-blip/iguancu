@@ -1,4 +1,5 @@
 # robots.txt for https://www.iguancu.cn
+# 本站允许搜索引擎与生成式引擎抓取，用于检索与引用。
 
 User-agent: *
 Allow: /
@@ -7,6 +8,36 @@ User-agent: Baiduspider
 Allow: /
 
 User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot
 Allow: /
 
 Host: https://www.iguancu.cn

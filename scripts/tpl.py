@@ -5,10 +5,31 @@ from config import BASE, BRAND, BRAND_SHORT, BRAND_NAV, BRAND_EN, SLOGAN, LOC, C
 
 YEAR = 2026
 
+def unified_jsonld(ld):
+    """把任意页面结构化数据统一成 @graph，并注入全局 Organization 与 WebSite。"""
+    org = org_jsonld()
+    website = website_jsonld()
+    if isinstance(ld, dict) and ld.get("@graph"):
+        nodes = list(ld["@graph"])
+        types = {n.get("@type") for n in nodes if isinstance(n, dict)}
+        if "Organization" not in types:
+            nodes.insert(0, org)
+        if "WebSite" not in types:
+            nodes.insert(1, website)
+        return {"@context": "https://schema.org", "@graph": nodes}
+    if isinstance(ld, dict) and ld.get("@type") == "Organization":
+        return {"@context": "https://schema.org", "@graph": [ld, website]}
+    node = ld if isinstance(ld, dict) else web_page_jsonld("", "", "")
+    nodes = [org, website, node]
+    # ServicePage 的 mainEntity(Service) 提到顶层，便于 AI/搜索引擎直接提取
+    if node.get("@type") == "ServicePage" and isinstance(node.get("mainEntity"), dict):
+        nodes.append(node.pop("mainEntity"))
+    return {"@context": "https://schema.org", "@graph": nodes}
+
 def seo_head(title, description, keywords, canonical, og_type="website", og_image=None, jsonld=None, extra_css=""):
     img = og_image or (BASE + "/assets/img/share-brand.jpg")
     canon = BASE + "/" + canonical
-    ld = jsonld if jsonld is not None else org_jsonld()
+    ld = unified_jsonld(jsonld if jsonld is not None else web_page_jsonld(title, description, canonical))
     ld_script = ('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False)) if ld else ""
     return f'''<!DOCTYPE html>
 <html lang="zh-CN">
@@ -19,6 +40,8 @@ def seo_head(title, description, keywords, canonical, og_type="website", og_imag
 <meta name="description" content="{description}">
 <meta name="keywords" content="{keywords}">
 <link rel="canonical" href="{canon}">
+<link rel="alternate" hreflang="zh-CN" href="{canon}">
+<link rel="alternate" hreflang="x-default" href="{canon}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
@@ -62,14 +85,30 @@ def org_jsonld():
             "contactType": "customer service",
             "contactOption": "TollFree",
             "areaServed": "CN",
-            "availableLanguage": ["Chinese"]
+            "availableLanguage": ["zh-CN", "Chinese"]
         }],
+        "openingHours": CONTACT["worktime"],
+        "availableLanguage": ["zh-CN", "Chinese"],
         "parentOrganization": {"@type": "Organization", "name": "莞促集团", "url": "https://www.guancu.com/"}
     }
 
-def web_page_jsonld(name, desc, url, ptype="WebPage"):
+def website_jsonld():
     return {
-        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": BRAND_SHORT,
+        "alternateName": BRAND_NAV,
+        "url": BASE + "/",
+        "publisher": {"@type": "Organization", "name": BRAND, "url": BASE + "/"},
+        "inLanguage": ["zh-CN", "Chinese"],
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": BASE + "/news.html?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+
+def web_page_jsonld(name, desc, url, ptype="WebPage"):
+    node = {
         "@type": ptype,
         "name": name,
         "description": desc,
@@ -78,6 +117,16 @@ def web_page_jsonld(name, desc, url, ptype="WebPage"):
         "isPartOf": {"@type": "WebSite", "name": BRAND_SHORT, "url": BASE + "/"},
         "publisher": {"@type": "Organization", "name": BRAND}
     }
+    if ptype == "ServicePage":
+        node["mainEntity"] = {
+            "@type": "Service",
+            "name": name,
+            "serviceType": name,
+            "description": desc,
+            "provider": {"@type": "Organization", "name": BRAND, "url": BASE + "/"},
+            "areaServed": {"@type": "AdministrativeArea", "name": "东莞市"}
+        }
+    return node
 
 def header(active=""):
     def link(h):

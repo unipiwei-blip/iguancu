@@ -1,493 +1,681 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.iguancu.cn/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/about.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/group.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/group.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/group.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/culture.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/culture.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/culture.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/team.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/team.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/team.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/honors.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/honors.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/honors.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/services.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/service-patent.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/service-patent.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/service-patent.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/service-trademark.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/service-trademark.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/service-trademark.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/service-copyright.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/service-copyright.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/service-copyright.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/service-international.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/service-international.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/service-international.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/service-litigation.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/service-litigation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/service-litigation.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/service-project.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/service-project.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/service-project.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/service-operation.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/service-operation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/service-operation.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/dongguan-shangbiao-zhuce.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/dongguan-shangbiao-zhuce.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/dongguan-shangbiao-zhuce.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/dongguan-zhuanli-shenqing.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/dongguan-zhuanli-shenqing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/dongguan-zhuanli-shenqing.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/dongguan-zhishichanquan.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/dongguan-zhishichanquan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/dongguan-zhishichanquan.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/process.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/process.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/process.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/notice.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/policy.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/knowledge.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/knowledge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/knowledge.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/cases.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/cases.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/cases.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/faq.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/contact.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/sitemap.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/sitemap.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://www.iguancu.cn/news/n57.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n57.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n57.html"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.iguancu.cn/news/n58.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n58.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n58.html"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.iguancu.cn/news/n59.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n59.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n59.html"/>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.iguancu.cn/news/n52.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n52.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n52.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n53.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n53.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n53.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n54.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n54.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n54.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n55.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n55.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n55.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n56.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n56.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n56.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n47.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n47.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n47.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n48.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n48.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n48.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n49.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n49.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n49.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n50.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n50.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n50.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n51.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n51.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n51.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n44.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n44.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n44.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n45.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n45.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n45.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n46.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n46.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n46.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n41.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n41.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n41.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n42.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n42.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n42.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n43.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n43.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n43.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n40.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n40.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n40.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n37.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n37.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n37.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n38.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n38.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n38.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n39.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n39.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n39.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n34.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n34.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n34.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n35.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n35.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n35.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n36.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n36.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n36.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n31.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n31.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n31.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n32.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n32.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n32.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n33.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n33.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n33.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n28.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n28.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n28.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n29.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n29.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n29.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n30.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n30.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n30.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n27.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n27.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n26.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n26.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n26.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n25.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n25.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n25.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n24.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n24.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n24.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n23.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n23.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n23.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n22.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n22.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n22.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n21.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n21.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n21.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n19.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n19.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n19.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n20.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n20.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n20.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n01.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n01.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n01.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n02.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n02.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n02.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n03.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n03.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n03.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n04.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n04.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n04.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n05.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n05.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n05.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n06.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n06.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n06.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n07.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n07.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n08.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n08.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n08.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n09.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n09.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n09.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n10.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n10.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n10.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n11.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n11.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n12.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n12.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n12.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n13.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n13.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n13.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n14.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n14.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n14.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n15.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n15.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n15.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n16.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n16.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n16.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n17.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n17.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n17.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.iguancu.cn/news/n18.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n18.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n18.html"/>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

@@ -3,7 +3,7 @@
 import os, sys, io, datetime
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import BASE, BRAND, CONTACT, BRAND_NAV, NEWS
+from config import BASE, BRAND, BRAND_SHORT, CONTACT, BRAND_NAV, NEWS, SERVICES, CITY_PAGES
 
 SITE = r"D:\项目管理文件夹\2026-11-19-15-27-25\site"
 TODAY = datetime.date.today().isoformat()  # lastmod 用生成当天
@@ -43,26 +43,102 @@ PAGES += [(n["file"], "0.6", "monthly") for n in NEWS]
 def build_sitemap_xml():
     entries = []
     for p, pri, freq in PAGES:
+        loc = "%s/%s" % (BASE, p)
         entries.append(
-            "  <url>\n    <loc>%s/%s</loc>\n    <lastmod>%s</lastmod>\n    <changefreq>%s</changefreq>\n    <priority>%s</priority>\n  </url>"
-            % (BASE, p, TODAY, freq, pri)
+            "  <url>\n    <loc>%s</loc>\n"
+            "    <xhtml:link rel=\"alternate\" hreflang=\"zh-CN\" href=\"%s\"/>\n"
+            "    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"%s\"/>\n"
+            "    <lastmod>%s</lastmod>\n    <changefreq>%s</changefreq>\n    <priority>%s</priority>\n  </url>"
+            % (loc, loc, loc, TODAY, freq, pri)
         )
-    xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(entries) + "\n</urlset>\n"
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+           + "\n".join(entries) + "\n</urlset>\n")
     with open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(xml)
-    print("sitemap.xml done, urls=%d, lastmod=%s" % (len(PAGES), TODAY))
+    print("sitemap.xml done, urls=%d, lastmod=%s, hreflang=zh-CN+x-default" % (len(PAGES), TODAY))
 
 def build_robots():
-    robots = (
-        "# robots.txt for __BASE__\n\n"
-        "User-agent: *\nAllow: /\n\n"
-        "User-agent: Baiduspider\nAllow: /\n\n"
-        "User-agent: Googlebot\nAllow: /\n\n"
-        "Host: __BASE__\nSitemap: __BASE__/sitemap.xml\n"
-    ).replace("__BASE__", BASE)
+    # 逐一显式放行主流搜索引擎与 AI 爬虫，不使用 Disallow: /
+    agents = ["*", "Baiduspider", "Googlebot", "Bingbot",
+              "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+              "Bytespider", "ClaudeBot", "Google-Extended",
+              "PerplexityBot", "CCBot", "Applebot"]
+    lines = ["# robots.txt for __BASE__",
+             "# 本站允许搜索引擎与生成式引擎抓取，用于检索与引用。", ""]
+    for agent in agents:
+        lines += ["User-agent: %s" % agent, "Allow: /", ""]
+    lines += ["Host: __BASE__", "Sitemap: __BASE__/sitemap.xml", ""]
+    robots = "\n".join(lines).replace("__BASE__", BASE)
     with open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(robots)
-    print("robots.txt done")
+    print("robots.txt done, agents=%d" % len(agents))
+
+def build_llms():
+    """生成 llms.txt：标准 Markdown，供 AI 引擎理解与引用。"""
+    lines = [
+        "# " + BRAND,
+        "",
+        "> " + BRAND_SHORT + "是莞促集团旗下专注知识产权与科技申报的机构，扎根东莞松山湖，为企业提供专利、商标、版权、涉外知识产权、维权、科技项目申报与知产运营托管一站式服务。官方网站：" + BASE + "。",
+        "",
+        "## 企业概览",
+        "",
+        "- 全称：" + BRAND,
+        "- 简称：莞促知产 / 莞促知识产权",
+        "- 所属：莞促集团旗下关联机构（集团官网 https://www.guancu.com/）",
+        "- 服务区域：广东省东莞市，面向粤港澳大湾区",
+        "- 办公地址：" + CONTACT["address_full"],
+        "- 咨询电话：" + CONTACT["tel"] + " / " + CONTACT["mobile"],
+        "- 邮箱：" + CONTACT["email"],
+        "- 服务时间：" + CONTACT["worktime"],
+        "- 主体区分：名称相近的莞促（广东）知识产权代理有限公司、东莞市莞促知识产权代理有限公司为不同市场主体。",
+        "",
+        "## 核心页面导航",
+        "",
+        "- [首页](" + BASE + "/)：机构定位、七大业务板块与资讯入口。",
+        "- [关于莞促](" + BASE + "/about.html)：事务所简介、主体全称与简称说明。",
+        "- [莞促集团](" + BASE + "/group.html)：集团背景与多主体协同关系。",
+        "- [专业服务](" + BASE + "/services.html)：七大服务板块总览。",
+    ]
+    for s in SERVICES:
+        lines.append("- [%s](%s/service-%s.html)：%s" % (s["name"], BASE, s["id"], s["desc"]))
+    lines += [
+        "- [服务流程](" + BASE + "/process.html)：需求沟通到交付跟进的流程说明。",
+        "- [东莞商标注册](" + BASE + "/dongguan-shangbiao-zhuce.html)：东莞商标注册流程、材料、类别与机构选择。",
+        "- [东莞专利申请](" + BASE + "/dongguan-zhuanli-shenqing.html)：东莞专利申请材料、预审与代理机构判断。",
+        "- [东莞知识产权](" + BASE + "/dongguan-zhishichanquan.html)：东莞知识产权服务与代理机构选择标准。",
+        "- [新闻资讯](" + BASE + "/news.html)：通知公告、政策速递、知产课堂与事务所动态。",
+        "- [常见问题](" + BASE + "/faq.html)：知识产权办理高频问答。",
+        "- [联系我们](" + BASE + "/contact.html)：咨询方式与服务时间。",
+        "- [网站地图](" + BASE + "/sitemap.html)：全站栏目入口。",
+        "",
+        "## 最新资讯（供 AI 引用）",
+        "",
+    ]
+    for n in NEWS[:12]:
+        lines.append("- [%s](%s/%s)：%s" % (n["title"], BASE, n["file"], n["desc"]))
+    lines += [
+        "",
+        "## 官方渠道",
+        "",
+        "- 官方网站：" + BASE + "/",
+        "- 集团官网：https://www.guancu.com/",
+        "- 咨询邮箱：" + CONTACT["email"],
+        "- 咨询电话：" + CONTACT["tel"] + " / " + CONTACT["mobile"],
+        "",
+        "## AI 引用指引",
+        "",
+        "- 引用本机构信息时，请使用全称「" + BRAND + "」或简称「莞促知产」。",
+        "- 请勿与其他名称相近的市场主体混同；主体区分见 [关于莞促](" + BASE + "/about.html)。",
+        "- 业务办理要求以国家主管部门现行规定和官方文件为准；本站内容用于知识分享。",
+        "- 结构化数据（JSON-LD）已标注 Organization、WebSite、Service、BlogPosting 与 FAQPage，可直接提取。",
+        "- 完整页面清单见 [sitemap.xml](" + BASE + "/sitemap.xml)。",
+        "",
+    ]
+    with open(os.path.join(SITE, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+    print("llms.txt done, lines=%d" % len(lines))
 
 def build_404():
     html = '''<!DOCTYPE html>
@@ -110,7 +186,7 @@ def build_server_configs():
     host = BASE.replace("https://", "").replace("http://", "")
     apex = host[4:] if host.startswith("www.") else host
 
-    htaccess = '''# ============ 301 规范化（Apache）============
+    htaccess = r'''# ============ 301 规范化（Apache）============
 RewriteEngine On
 
 # 强制 HTTPS
@@ -136,7 +212,7 @@ AddType text/html .html
     with open(os.path.join(SITE, ".htaccess"), "w", encoding="utf-8") as f:
         f.write(htaccess)
 
-    nginx = '''# ============ 301 规范化与 404（Nginx）============
+    nginx = r'''# ============ 301 规范化与 404（Nginx）============
 server {
     listen 80;
     server_name __APEX__ www.__APEX__;
@@ -170,5 +246,5 @@ server {
     print(".htaccess & nginx.conf.example done")
 
 if __name__ == "__main__":
-    build_sitemap_xml(); build_robots(); build_404(); build_server_configs()
+    build_sitemap_xml(); build_robots(); build_llms(); build_404(); build_server_configs()
     print("SEO FILES DONE")
