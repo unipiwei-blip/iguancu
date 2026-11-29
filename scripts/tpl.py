@@ -42,7 +42,7 @@ def org_jsonld():
         "@type": "Organization",
         "name": BRAND,
         "legalName": BRAND,
-        "alternateName": [BRAND_SHORT, BRAND_NAV],
+        "alternateName": [BRAND_SHORT, "莞促知识产权", BRAND_NAV],
         "disambiguatingDescription": "广东莞促知识产权代理事务所（普通合伙），简称莞促知产，官方网站 " + BASE + "，与名称相近的莞促（广东）知识产权代理有限公司、东莞市莞促知识产权代理有限公司为不同市场主体。",
         "url": BASE + "/",
         "logo": BASE + "/assets/img/logo-blue.png",
