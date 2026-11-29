@@ -27,7 +27,6 @@ def seo_head(title, description, keywords, canonical, og_type="website", og_imag
 <meta property="og:site_name" content="{BRAND}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow">
-<meta name="author" content="{BRAND}">
 <meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}">
 <meta name="baidu-site-verification" content="{BAIDU_SITE_VERIFICATION}">
 <link rel="icon" href="/assets/img/logo-blue.png" type="image/png">
