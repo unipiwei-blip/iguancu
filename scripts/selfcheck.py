@@ -65,7 +65,9 @@ for f in files:
 # 4 robots
 robots = io.open('robots.txt', encoding='utf-8').read()
 for ua in ['*','Baiduspider','Googlebot','Bingbot','GPTBot','OAI-SearchBot','ChatGPT-User',
-           'Bytespider','ClaudeBot','Google-Extended','PerplexityBot']:
+           'Bytespider','ClaudeBot','Google-Extended','PerplexityBot',
+           'Sogou web spider','360Spider','QuarkBot','PetalBot','YisouSpider',
+           'DeepSeekBot','QwenBot','ErnieBot','TencentAIspider','MoonshotBot']:
     if not re.search(r'User-agent:\s*' + re.escape(ua) + r'\s*\nAllow:\s*/', robots): err('robots 未放行：' + ua)
 if 'Disallow: /' in robots: err('robots 存在 Disallow: / 误伤')
 if 'Host: ' + BASE not in robots: err('robots 缺 Host')
@@ -75,7 +77,7 @@ if 'Sitemap: ' + BASE + '/sitemap.xml' not in robots: err('robots 缺 Sitemap')
 if not os.path.exists('llms.txt'): err('llms.txt 不存在')
 else:
     llms = io.open('llms.txt', encoding='utf-8').read()
-    for sec in ['# ', '## 企业概览', '## 核心页面导航', '## 官方渠道', '## AI 引用指引']:
+    for sec in ['# ', '## 企业概览', '## 核心页面导航', '## 最新资讯', '## 官方渠道', '## AI 与智能体抓取说明', '## AI 引用指引']:
         if sec not in llms: err('llms.txt 缺章节：' + sec)
     for n in NEWS[:3]:
         if n['file'] not in llms: err('llms.txt 缺资讯链接：' + n['file'])

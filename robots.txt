@@ -7,10 +7,58 @@ Allow: /
 User-agent: Baiduspider
 Allow: /
 
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: HaosouSpider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: QuarkBot
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: ErnieBot
+Allow: /
+
+User-agent: TencentAIspider
+Allow: /
+
+User-agent: MoonshotBot
+Allow: /
+
+User-agent: ChatGLM
+Allow: /
+
+User-agent: SparkDesk
 Allow: /
 
 User-agent: GPTBot
@@ -22,10 +70,13 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: Bytespider
+User-agent: ClaudeBot
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: Google-Extended
@@ -34,10 +85,28 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
 User-agent: CCBot
 Allow: /
 
-User-agent: Applebot
+User-agent: AI2Bot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 Host: https://www.iguancu.cn

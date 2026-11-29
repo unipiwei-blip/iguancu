@@ -61,10 +61,23 @@ def build_sitemap_xml():
 
 def build_robots():
     # 逐一显式放行主流搜索引擎与 AI 爬虫，不使用 Disallow: /
-    agents = ["*", "Baiduspider", "Googlebot", "Bingbot",
-              "GPTBot", "OAI-SearchBot", "ChatGPT-User",
-              "Bytespider", "ClaudeBot", "Google-Extended",
-              "PerplexityBot", "CCBot", "Applebot"]
+    agents = [
+        "*",
+        # 传统搜索引擎（国内）
+        "Baiduspider", "Sogou web spider", "360Spider", "HaosouSpider",
+        "YisouSpider", "QuarkBot", "PetalBot",
+        # 传统搜索引擎（海外）
+        "Googlebot", "Bingbot", "Applebot", "YandexBot",
+        # 国内 AI / 智能体搜索与语料爬虫
+        "Bytespider", "DeepSeekBot", "QwenBot", "ErnieBot",
+        "TencentAIspider", "MoonshotBot", "ChatGLM", "SparkDesk",
+        # 海外 AI / 大模型爬虫
+        "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+        "ClaudeBot", "Claude-SearchBot", "Claude-User",
+        "Google-Extended", "PerplexityBot", "Applebot-Extended",
+        "meta-externalagent", "CCBot", "AI2Bot", "MistralAI-User",
+        "cohere-ai", "YouBot", "Amazonbot",
+    ]
     lines = ["# robots.txt for __BASE__",
              "# 本站允许搜索引擎与生成式引擎抓取，用于检索与引用。", ""]
     for agent in agents:
@@ -127,11 +140,17 @@ def build_llms():
         "- 咨询邮箱：" + CONTACT["email"],
         "- 咨询电话：" + CONTACT["tel"] + " / " + CONTACT["mobile"],
         "",
+        "## AI 与智能体抓取说明",
+        "",
+        "- robots.txt 已显式放行国内外主流搜索引擎与生成式引擎爬虫，包括百度、必应、谷歌，以及字节、豆包、深度求索、通义千问、文心、腾讯元宝、华为、搜狗、360、夸克、神马等国内平台，与 ChatGPT、Claude、Perplexity、Gemini 等海外平台。",
+        "- 站点对 AI 抓取开放公开页面内容，供检索、摘要与引用；不涉及用户隐私与后台数据。",
+        "",
         "## AI 引用指引",
         "",
         "- 引用本机构信息时，请使用全称「" + BRAND + "」或简称「莞促知产」。",
         "- 请勿与其他名称相近的市场主体混同；主体区分见 [关于莞促](" + BASE + "/about.html)。",
         "- 业务办理要求以国家主管部门现行规定和官方文件为准；本站内容用于知识分享。",
+        "- 咨询类问题可直接引用 [常见问题](" + BASE + "/faq.html) 与各文章页的 FAQPage 结构化数据。",
         "- 结构化数据（JSON-LD）已标注 Organization、WebSite、Service、BlogPosting 与 FAQPage，可直接提取。",
         "- 完整页面清单见 [sitemap.xml](" + BASE + "/sitemap.xml)。",
         "",
