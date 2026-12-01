@@ -176,6 +176,18 @@ CULTURE = {
 
 # 资讯统一在 news.html 发布，按 cat 归类到 notice/policy/knowledge 等栏目
 NEWS = [
+    {"file": "news/n65.html", "cat": "知产课堂", "date": "2026-12-01",
+     "title": "涉美案件激增37%，产品出海前这道风险筛查别省",
+     "cover": "assets/img/covers/cover-go-ip-risk.jpg",
+     "desc": "一份涉外纠纷报告显示，上半年中国企业涉美知识产权案件同比增长37.31%，同期美国整体诉讼量反而下降。莞促知产结合3D打印出海判赔案与商标抢注乱象，讲清产品出海前的风险筛查与应诉准备。"},
+    {"file": "news/n66.html", "cat": "政策速递", "date": "2026-12-01",
+     "title": "从4458万技术秘密案看趋势：恶意侵权为何越罚越重",
+     "cover": "assets/img/covers/cover-punitive-case.jpg",
+     "desc": "最高法近期发布的典型案例显示，惩罚性赔偿正在把手握证据的恶意侵权者推向更高赔偿。莞促知产剖析技术秘密、重复侵权与字号仿冒三类案例，讲清趋势背后企业该怎么做。"},
+    {"file": "news/n67.html", "cat": "事务所动态", "date": "2026-12-01",
+     "title": "沉睡专利被唤醒、数据能融资：知产运用正在变成真金白银",
+     "cover": "assets/img/covers/cover-ip-monetize.jpg",
+     "desc": "专利转让许可三年增长48%，广东颁发数据知识产权证书5914件、质押融资约13亿元。莞促知产结合最新转化数据，讲清企业如何把专利与数据这两类资产盘活成可交易、可融资的经营资源。"},
     {"file": "news/n60.html", "cat": "政策速递", "date": "2026-11-30",
      "title": "广东知识产权十五五规划出炉，东莞企业要看懂这几个数字",
      "cover": "assets/img/covers/cover-gd-15plan.jpg",
