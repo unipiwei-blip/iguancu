@@ -176,6 +176,16 @@ CULTURE = {
 
 # 资讯统一在 news.html 发布，按 cat 归类到 notice/policy/knowledge 等栏目
 NEWS = [
+    {"file": "news/n75.html", "cat": "知产课堂", "date": "2026-12-05",
+     "title": "实用新型维权为什么先要专利权评价报告？东莞专利申请实务讲清",
+     "cover": "assets/img/covers/cover-patent-infringement.jpg",
+     "keywords": "东莞专利申请,专利权评价报告,实用新型专利,松山湖知识产权,东莞知识产权代理,专利维权",
+     "desc": "实用新型专利经初步审查即可授权，维权时却常被要求出具专利权评价报告。结合《中华人民共和国专利法》第四十条与第六十六条，讲清评价报告的出具主体、使用场景与准备要点，帮助东莞企业把权利稳定性核查前移。"},
+    {"file": "news/n76.html", "cat": "知产课堂", "date": "2026-12-05",
+     "title": "商标注册地址变了要办变更吗？东莞商标注册后续维护三道期限",
+     "cover": "assets/img/covers/cover-trademark-renewal.jpg",
+     "keywords": "东莞商标注册,商标变更,商标续展,松山湖知识产权,东莞知识产权代理,撤三答辩",
+     "desc": "商标注册并非领证即结束。依据《中华人民共和国商标法》关于变更、续展与连续三年不使用撤销的规定，梳理地址变更、续展宽展与使用证据三道期限，说明东莞商标注册后怎样把权利长期维持住。"},
     {"file": "news/n74.html", "cat": "知产课堂", "date": "2026-12-04",
      "title": "出海商标为什么要提前布局？这些风险关口要看清",
      "cover": "assets/img/covers/cover-go-trademark.jpg",
