@@ -176,6 +176,16 @@ CULTURE = {
 
 # 资讯统一在 news.html 发布，按 cat 归类到 notice/policy/knowledge 等栏目
 NEWS = [
+    {"file": "news/n81.html", "cat": "政策速递", "date": "2026-12-08",
+     "title": "商标异议期将缩至两个月：东莞商标注册怎样提前做监测",
+     "cover": "assets/img/covers/cover-trademark.jpg",
+     "keywords": "东莞商标注册,商标异议,异议期,新商标法,东莞知识产权代理,松山湖知识产权",
+     "desc": "现行商标法第三十三条规定初步审定公告后三个月内可提出异议；2026年修订的商标法将于2027年1月1日起施行，第三十六条把异议期调整为两个月。结合公开条款梳理东莞商标注册如何前移监测、准备证据与安排答复。"},
+    {"file": "news/n82.html", "cat": "知产课堂", "date": "2026-12-08",
+     "title": "东莞专利申请怎样走优先审查？符合条件与答复期限的三个关口",
+     "cover": "assets/img/covers/cover-patent.jpg",
+     "keywords": "东莞专利申请,专利优先审查,实质审查,审查意见答复,东莞知识产权代理,松山湖知识产权",
+     "desc": "依据《专利优先审查管理办法》（国家知识产权局令第76号），梳理可请求优先审查的案件类型、六类可请求情形、电子申请与推荐意见要求，以及同意优先审查后的答复期限，说明东莞专利申请的适用路径。"},
     {"file": "news/n79.html", "cat": "知产课堂", "date": "2026-12-07",
      "title": "专利申请被驳回还能补救吗？东莞专利申请驳回复审的三个月窗口",
      "cover": "assets/img/covers/cover-rejection-patent.jpg",
