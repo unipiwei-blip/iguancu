@@ -209,6 +209,14 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://www.iguancu.cn/news/n99.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n99.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n99.html"/>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.iguancu.cn/news/n97.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.iguancu.cn/news/n97.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.iguancu.cn/news/n97.html"/>
